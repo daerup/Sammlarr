@@ -10,9 +10,9 @@
       },
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.342, )",
-        "resolved": "3.0.342",
-        "contentHash": "g8p2VDRGOui0eTVEOG0MOS6ib4IPNVDwSSier3o95S1xeJltMF8ntpuBWzzmn6A6Y5a0VcEmeGkrMLNXPs/QeQ=="
+        "requested": "[3.0.343, )",
+        "resolved": "3.0.343",
+        "contentHash": "dhLA2PLB5baQSVLk80XFl30rB07Mznl2q9qa7N3a/xfcxj44E6KtmlqW5iZFJ2sjLd/2JxzYy+LXFmuOuoumzA=="
       },
       "Microsoft.CodeAnalysis.BannedApiAnalyzers": {
         "type": "Direct",
@@ -87,23 +87,23 @@
       },
       "Grpc.Core.Api": {
         "type": "Transitive",
-        "resolved": "2.70.0",
-        "contentHash": "66UotvWcSIq41oiQhLWcQACyKPM4umxXNiht5DQTLZJfNwEswWOcS7Z0xIEHyNIBE7ZpjotH22bEjTkvhPxmVw=="
+        "resolved": "2.71.0",
+        "contentHash": "QquqUC37yxsDzd1QaDRsH2+uuznWPTS8CVE2Yzwl3CvU4geTNkolQXoVN812M2IwT6zpv3jsZRc9ExJFNFslTg=="
       },
       "Grpc.Net.Client": {
         "type": "Transitive",
-        "resolved": "2.70.0",
-        "contentHash": "xNv0FFCVJa5S1beUtye82WFCxKThuE1jbN8DO1x1Rj8VSIWXLBUmfSID5a1fGzsU2R/EMfwPoWclJ2RMfQuGXw==",
+        "resolved": "2.71.0",
+        "contentHash": "U1vr20r5ngoT9nlb7wejF28EKN+taMhJsV9XtK9MkiepTZwnKxxiarriiMfCHuDAfPUm9XUjFMn/RIuJ4YY61w==",
         "dependencies": {
-          "Grpc.Net.Common": "2.70.0"
+          "Grpc.Net.Common": "2.71.0"
         }
       },
       "Grpc.Net.Common": {
         "type": "Transitive",
-        "resolved": "2.70.0",
-        "contentHash": "rBdEUMyCwa+iB8mqC6JKyPbj3SBHHkReJj/yy/XKJI63GcG6w9DJMMGTVcYHqq4Ci2W4m0HT4jt2pFfFscar8g==",
+        "resolved": "2.71.0",
+        "contentHash": "v0c8R97TwRYwNXlC8GyRXwYTCNufpDfUtj9la+wUrZFzVWkFJuNAltU+c0yI3zu0jl54k7en6u2WKgZgd57r2Q==",
         "dependencies": {
-          "Grpc.Core.Api": "2.70.0"
+          "Grpc.Core.Api": "2.71.0"
         }
       },
       "HtmlSanitizer": {
@@ -722,13 +722,13 @@
       },
       "SkiaSharp.NativeAssets.macOS": {
         "type": "Transitive",
-        "resolved": "4.157.0",
-        "contentHash": "s44YB0BMAEudDf/AdcJLCcN6AXxhpKto0ZnJjats1TwNC+SD4mI2FhotDft58M593Ocea1ra6ad5slfJBhxfvg=="
+        "resolved": "4.158.0",
+        "contentHash": "KldVRYCbwIQtAfUyGGKnkPeGYZohvRikZI0sHe9f4QxN0LtKqn70j4GB4diEVcfpO5/Tt3+H/aIqUCZ1wRgTdg=="
       },
       "SkiaSharp.NativeAssets.Win32": {
         "type": "Transitive",
-        "resolved": "4.157.0",
-        "contentHash": "tP54cTnPqGrzf2pBcyupMZWdIUjV34ELdKuh3/c329kRQF4UCVLZvilQZrDMqPJ9P/+AUJC8kDRMBgT/jBvYug=="
+        "resolved": "4.158.0",
+        "contentHash": "7+7mqPOFD8oINjuVHS358PpOX2yERNnBZbQDFhPeHxEYLpOmMEaO+k7XzKdhPEUiPRZtLvf3RmG1xJRaAaEUZw=="
       },
       "Spectre.Console": {
         "type": "Transitive",
@@ -840,11 +840,11 @@
       },
       "WolverineFx.RDBMS": {
         "type": "Transitive",
-        "resolved": "6.64.2",
-        "contentHash": "EPMlZmGXsy0E/E6ule58yCal+IREHAhwyKk01EH0R2FWYCBhVbnd1+II0WE6EH+me9Ay5pGh7vvQKi2jQbGpyg==",
+        "resolved": "6.66.1",
+        "contentHash": "+MiWw0jZazV6ah7eaWwZ82WFwdDiRiFphn4krvjuiFStFOqFdlXXQy0iqRojf2Nti7ifaXt34LRcYh6FaVvwgg==",
         "dependencies": {
           "Weasel.Core": "9.50.0",
-          "WolverineFx": "6.64.2"
+          "WolverineFx": "6.66.1"
         }
       },
       "api": {
@@ -857,8 +857,8 @@
           "Observability": "[1.0.0, )",
           "OpenTelemetry.Instrumentation.Http": "[1.21.0, )",
           "Shared": "[1.0.0, )",
-          "SkiaSharp": "[4.157.0, )",
-          "SkiaSharp.NativeAssets.Linux.NoDependencies": "[4.157.0, )"
+          "SkiaSharp": "[4.158.0, )",
+          "SkiaSharp.NativeAssets.Linux.NoDependencies": "[4.158.0, )"
         }
       },
       "contracts": {
@@ -874,7 +874,7 @@
           "Humanizer.Core": "[3.0.10, )",
           "Observability": "[1.0.0, )",
           "Shared": "[1.0.0, )",
-          "System.Linq.Dynamic.Core": "[1.7.4, )",
+          "System.Linq.Dynamic.Core": "[1.8.0, )",
           "TickerQ": "[10.4.0, )"
         }
       },
@@ -906,8 +906,8 @@
           "Contracts": "[1.0.0, )",
           "Humanizer.Core": "[3.0.10, )",
           "Shared": "[1.0.0, )",
-          "WolverineFx": "[6.64.2, )",
-          "WolverineFx.Sqlite": "[6.64.2, )"
+          "WolverineFx": "[6.66.1, )",
+          "WolverineFx.Sqlite": "[6.66.1, )"
         }
       },
       "observability": {
@@ -917,10 +917,10 @@
           "Microsoft.Extensions.DependencyInjection": "[11.0.0, )",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "[1.21.0, )",
           "OpenTelemetry.Extensions.Hosting": "[1.21.0, )",
-          "Serilog": "[4.4.0, )",
+          "Serilog": "[4.4.1, )",
           "Serilog.Extensions.Hosting": "[11.0.0, )",
           "Serilog.Sinks.Console": "[6.1.1, )",
-          "Serilog.Sinks.OpenTelemetry": "[4.2.0, )",
+          "Serilog.Sinks.OpenTelemetry": "[4.3.0, )",
           "Shared": "[1.0.0, )"
         }
       },
@@ -939,13 +939,13 @@
           "BlazorBlueprint.Icons.Lucide": "[2.0.2, )",
           "BlazorBlueprint.Primitives": "[4.2.0, )",
           "Contracts": "[1.0.0, )",
-          "CronExpressionDescriptor": "[3.1.0, )",
+          "CronExpressionDescriptor": "[3.5.0, )",
           "Humanizer.Core": "[3.0.10, )",
           "Microsoft.AspNetCore.Components.Authorization": "[11.0.0, )",
           "Microsoft.AspNetCore.Components.Web": "[11.0.0, )",
           "Observability": "[1.0.0, )",
           "Semver": "[3.0.0, )",
-          "Serilog": "[4.4.0, )",
+          "Serilog": "[4.4.1, )",
           "Shared": "[1.0.0, )"
         }
       },
@@ -984,9 +984,9 @@
       },
       "CronExpressionDescriptor": {
         "type": "CentralTransitive",
-        "requested": "[3.1.0, )",
-        "resolved": "3.1.0",
-        "contentHash": "llsgtFprhJa9DMpKVZXZYb3glT0sz7fsuvvQwMnRUEp9PThwrzR0JRuOzVpHvSgJBwg/Y3gx7YcsXzooIbOIBg=="
+        "requested": "[3.5.0, )",
+        "resolved": "3.5.0",
+        "contentHash": "1b9kC5JszuhqnUk+Xotj1YZezBbMJwlE2lg8Ww4aMuuAu2qkPehpKGIHcALmoQ4yuQa1vbUnYfNB1y1Y7DBmwg=="
       },
       "Cronos": {
         "type": "CentralTransitive",
@@ -1157,9 +1157,9 @@
       },
       "Serilog": {
         "type": "CentralTransitive",
-        "requested": "[4.4.0, )",
-        "resolved": "4.4.0",
-        "contentHash": "ZC6Le3rr4TVJJjS4KsQAesxeF1EhW9qcZmmG7eP5Y2G3+gTGkJEUXkq4+tZNPtyp05I0wWOxnIjwtxFweJsObw=="
+        "requested": "[4.4.1, )",
+        "resolved": "4.4.1",
+        "contentHash": "tHAtWZZYxlkbgil6fptT4ehPwtIFB1C7gNGqweY/G6xYyNZ1+stsHGi7QpMwFpPx2p2VJzUJ0hIKwRKYVt0S0w=="
       },
       "Serilog.Extensions.Hosting": {
         "type": "CentralTransitive",
@@ -1182,36 +1182,36 @@
       },
       "Serilog.Sinks.OpenTelemetry": {
         "type": "CentralTransitive",
-        "requested": "[4.2.0, )",
-        "resolved": "4.2.0",
-        "contentHash": "PzMCyE5G19tjr5IZEi5qg+4UU5QrxBEoBEMu/hhYybTrGKXqUDiSGWKZNUDBgelaVKqLADlsmlJVyKce5SyPrg==",
+        "requested": "[4.3.0, )",
+        "resolved": "4.3.0",
+        "contentHash": "jhD8y6QLMQSFXi95rSyYukrgZaysaM/7zq1NteZM0dEYNOd3DzONWtpFWBaL6Ch/PGDxn0dzo9AjU6jSXOfUfQ==",
         "dependencies": {
           "Google.Protobuf": "3.30.1",
-          "Grpc.Net.Client": "2.70.0",
+          "Grpc.Net.Client": "2.71.0",
           "Serilog": "4.2.0"
         }
       },
       "SkiaSharp": {
         "type": "CentralTransitive",
-        "requested": "[4.157.0, )",
-        "resolved": "4.157.0",
-        "contentHash": "C0PYSs8z0OGihExuIPaCEJnoEmDwiVRTFmDI2TZ44rWr2u7UiQX4rZyEwfVSHEiV5Zn/FYh1WbcO9uMPRxAsbw==",
+        "requested": "[4.158.0, )",
+        "resolved": "4.158.0",
+        "contentHash": "EcQW2hYO9N23HaU3JbuqLJOsowxt9uJBBTUvQK9hNvs+sJOz17IBE6gpd5L8R6RcbvalbuRtI4WslZSfS/edVQ==",
         "dependencies": {
-          "SkiaSharp.NativeAssets.Win32": "4.157.0",
-          "SkiaSharp.NativeAssets.macOS": "4.157.0"
+          "SkiaSharp.NativeAssets.Win32": "4.158.0",
+          "SkiaSharp.NativeAssets.macOS": "4.158.0"
         }
       },
       "SkiaSharp.NativeAssets.Linux.NoDependencies": {
         "type": "CentralTransitive",
-        "requested": "[4.157.0, )",
-        "resolved": "4.157.0",
-        "contentHash": "7skQaAxilNr4giLQPr1HMTFrwhUAJKI2Qlr7Djybi/e24Td/F4j7lIRf7DKJeHfH9mdxvD000o/NciDd8lSg5A=="
+        "requested": "[4.158.0, )",
+        "resolved": "4.158.0",
+        "contentHash": "LKlvs3hQ5i3YlrWnXZEbDaC45BmglLDCH5CQJ3CeAzRiYmrAzw9+86yykh2yrLiKtRhVhdEgcmb+E8b8yRHksQ=="
       },
       "System.Linq.Dynamic.Core": {
         "type": "CentralTransitive",
-        "requested": "[1.7.4, )",
-        "resolved": "1.7.4",
-        "contentHash": "2VJGKUdPjA59aqv/ehvBS+oVoFQqqsiVZlbcyDmuwypgy96Ss1/b8U13Yufk0TXtzveMWAPQAfnZzH+bs1r7Vw=="
+        "requested": "[1.8.0, )",
+        "resolved": "1.8.0",
+        "contentHash": "N+jkzk02lTC/nJPHwpmwz/6EjJL8SUoUk5yP2C1NGlaT43BaIjArbjO7faV4dSXGppI0Cs3gFmX0YziocwjIiw=="
       },
       "TickerQ": {
         "type": "CentralTransitive",
@@ -1241,9 +1241,9 @@
       },
       "WolverineFx": {
         "type": "CentralTransitive",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "Ygj/Sx+o7Nt+iKsq6BiYW8AnPDUUPJRXGb8PYDZCnvAxCNSaoq11/jUMeBcisllelWjWQX2Wd/v8yVfiknLyEg==",
+        "requested": "[6.66.1, )",
+        "resolved": "6.66.1",
+        "contentHash": "DHx/zR3dKd3GMB9CwBTf5Nj75AlHwh+cBLyXX2JaDFS/p7XVPwPoC4OasfiwMNBOQvdk5PC8W5VjqOxKBB7SRw==",
         "dependencies": {
           "Cronos": "0.11.0",
           "JasperFx": "2.102.0",
@@ -1261,12 +1261,12 @@
       },
       "WolverineFx.Sqlite": {
         "type": "CentralTransitive",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "sSb1EkbgK7wEZ8hSbSd2+ZgGUrtV/upbynchTvYRBWPR+IrLEOwm6nnxGfHdWhTohEJ+QN9b8XqeFg20zdpABA==",
+        "requested": "[6.66.1, )",
+        "resolved": "6.66.1",
+        "contentHash": "AXgu99Mp0FUdKTUSMsTovI8sqkJSfU0uC8S3Koci4y2IJLiMqsL4EbKn3uYjDUcUSWovzym7d6DEVA1ZbnpQfw==",
         "dependencies": {
           "Weasel.Sqlite": "9.50.0",
-          "WolverineFx.RDBMS": "6.64.2"
+          "WolverineFx.RDBMS": "6.66.1"
         }
       }
     }

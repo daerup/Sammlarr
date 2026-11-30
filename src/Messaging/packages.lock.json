@@ -16,9 +16,9 @@
       },
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.342, )",
-        "resolved": "3.0.342",
-        "contentHash": "g8p2VDRGOui0eTVEOG0MOS6ib4IPNVDwSSier3o95S1xeJltMF8ntpuBWzzmn6A6Y5a0VcEmeGkrMLNXPs/QeQ=="
+        "requested": "[3.0.343, )",
+        "resolved": "3.0.343",
+        "contentHash": "dhLA2PLB5baQSVLk80XFl30rB07Mznl2q9qa7N3a/xfcxj44E6KtmlqW5iZFJ2sjLd/2JxzYy+LXFmuOuoumzA=="
       },
       "Microsoft.CodeAnalysis.BannedApiAnalyzers": {
         "type": "Direct",
@@ -28,9 +28,9 @@
       },
       "WolverineFx": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "Ygj/Sx+o7Nt+iKsq6BiYW8AnPDUUPJRXGb8PYDZCnvAxCNSaoq11/jUMeBcisllelWjWQX2Wd/v8yVfiknLyEg==",
+        "requested": "[6.66.1, )",
+        "resolved": "6.66.1",
+        "contentHash": "DHx/zR3dKd3GMB9CwBTf5Nj75AlHwh+cBLyXX2JaDFS/p7XVPwPoC4OasfiwMNBOQvdk5PC8W5VjqOxKBB7SRw==",
         "dependencies": {
           "Cronos": "0.11.0",
           "JasperFx": "2.102.0",
@@ -48,12 +48,12 @@
       },
       "WolverineFx.Sqlite": {
         "type": "Direct",
-        "requested": "[6.64.2, )",
-        "resolved": "6.64.2",
-        "contentHash": "sSb1EkbgK7wEZ8hSbSd2+ZgGUrtV/upbynchTvYRBWPR+IrLEOwm6nnxGfHdWhTohEJ+QN9b8XqeFg20zdpABA==",
+        "requested": "[6.66.1, )",
+        "resolved": "6.66.1",
+        "contentHash": "AXgu99Mp0FUdKTUSMsTovI8sqkJSfU0uC8S3Koci4y2IJLiMqsL4EbKn3uYjDUcUSWovzym7d6DEVA1ZbnpQfw==",
         "dependencies": {
           "Weasel.Sqlite": "9.50.0",
-          "WolverineFx.RDBMS": "6.64.2"
+          "WolverineFx.RDBMS": "6.66.1"
         }
       },
       "FastExpressionCompiler": {
@@ -342,11 +342,11 @@
       },
       "WolverineFx.RDBMS": {
         "type": "Transitive",
-        "resolved": "6.64.2",
-        "contentHash": "EPMlZmGXsy0E/E6ule58yCal+IREHAhwyKk01EH0R2FWYCBhVbnd1+II0WE6EH+me9Ay5pGh7vvQKi2jQbGpyg==",
+        "resolved": "6.66.1",
+        "contentHash": "+MiWw0jZazV6ah7eaWwZ82WFwdDiRiFphn4krvjuiFStFOqFdlXXQy0iqRojf2Nti7ifaXt34LRcYh6FaVvwgg==",
         "dependencies": {
           "Weasel.Core": "9.50.0",
-          "WolverineFx": "6.64.2"
+          "WolverineFx": "6.66.1"
         }
       },
       "contracts": {
@@ -425,7 +425,7 @@
       },
       "System.Linq.Dynamic.Core": {
         "type": "CentralTransitive",
-        "requested": "[1.7.4, )",
+        "requested": "[1.8.0, )",
         "resolved": "1.7.4",
         "contentHash": "2VJGKUdPjA59aqv/ehvBS+oVoFQqqsiVZlbcyDmuwypgy96Ss1/b8U13Yufk0TXtzveMWAPQAfnZzH+bs1r7Vw=="
       },
