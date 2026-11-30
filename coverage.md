@@ -3,14 +3,14 @@
 
 |||
 |:---|:---|
-| Generated on: | 11/30/2026 - 01:00:18 |
+| Generated on: | 11/30/2026 - 07:14:25 |
 | Parser: | MultiReport (9x Cobertura) |
 | Assemblies: | 11 |
 | Classes: | 1600 |
 | Files: | 1129 |
-| **Line coverage:** | 88.3% (44270 of 50111) |
-| Covered lines: | 44270 |
-| Uncovered lines: | 5841 |
+| **Line coverage:** | 88.3% (44257 of 50111) |
+| Covered lines: | 44257 |
+| Uncovered lines: | 5854 |
 | Coverable lines: | 50111 |
 | Total lines: | 73947 |
 | **Branch coverage:** | 80.8% (16781 of 20749) |
@@ -399,11 +399,11 @@
 |Contracts.Wantlist.WantlistAdded|100%||
 
 </details>
-<details><summary>Core - 97%</summary>
+<details><summary>Core - 96.8%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**Core**|**97%**|**88.1%**|
+|**Core**|**96.8%**|**88.1%**|
 |Core.Announcing.Announcer|100%||
 |Core.Announcing.AnnouncingModule|100%||
 |Core.Announcing.EventPublisher|100%|100%|
@@ -480,8 +480,8 @@
 |Core.Jobs.FeedRunJobHandler|100%|100%|
 |Core.Jobs.JobAlarm|90.2%|83.3%|
 |Core.Jobs.JobQueue|98.4%|88.8%|
-|Core.Jobs.JobRunner|79.5%|83.3%|
-|Core.Jobs.JobRunner<TRequest>|79.5%|83.3%|
+|Core.Jobs.JobRunner|76.1%|83.3%|
+|Core.Jobs.JobRunner<TRequest>|76.1%|83.3%|
 |Core.Jobs.JobRunnerStatus|100%||
 |Core.Jobs.JobRunnerStatus.Session|100%||
 |Core.Jobs.JobSignal|100%||
@@ -544,8 +544,8 @@
 |Core.Processing.QueryProcessor.RuleChecks<T>|100%|100%|
 |Core.Processing.QueryProcessor.SlotLine<T>|100%||
 |Core.Processing.QueryProcessor.SlotLine<T>|100%|100%|
-|Core.Processing.QueryProcessor<T>|100%|96.8%|
 |Core.Processing.QueryProcessor<T>|100%|92.3%|
+|Core.Processing.QueryProcessor<T>|100%|96.8%|
 |Core.Processing.ShuffleRank|100%||
 |Core.Providers.ProviderRateLimitReporter|100%|100%|
 |Core.Providers.ProvidersModule|100%||
@@ -563,7 +563,7 @@
 |Core.TickerFunctions.DatasetTicker|0%||
 |Core.TickerFunctions.FeedRunTicker|0%||
 |Core.TickerFunctions.HousekeepingTicker|0%||
-|Core.TickerQInstanceFactoryExtensions|54.2%|100%|
+|Core.TickerQInstanceFactoryExtensions|34.2%|100%|
 |Core.Usage.FeedRunUsage|100%|100%|
 |Core.Usage.FeedRunUsage.Running|100%|100%|
 |Core.Usage.Medians|100%|100%|
