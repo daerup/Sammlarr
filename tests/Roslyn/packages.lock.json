@@ -47,40 +47,40 @@
       },
       "TUnit": {
         "type": "Direct",
-        "requested": "[1.90.0, )",
-        "resolved": "1.90.0",
-        "contentHash": "NaUbCxJou0lQmxWi/9Z/AkkteMbO4iaQnyaPPXwCsDRU1G+JU0JepN+I27eHlS5CUqACXJAqoi5W7xteOovODQ==",
+        "requested": "[1.90.6, )",
+        "resolved": "1.90.6",
+        "contentHash": "eggqWPqIlte4LmDDySobT5t0Q+B7tdt4L6OzksaO6ESb+iYal/ZQgLnRSsfkcCCSAFoWHs6GSeNny4hTUVXvxw==",
         "dependencies": {
           "Microsoft.Testing.Extensions.CodeCoverage": "18.12.0",
           "Microsoft.Testing.Extensions.Telemetry": "2.5.3",
           "Microsoft.Testing.Extensions.TrxReport": "2.5.3",
-          "TUnit.Assertions": "1.90.0",
-          "TUnit.Engine": "1.90.0"
+          "TUnit.Assertions": "1.90.6",
+          "TUnit.Engine": "1.90.6"
         }
       },
       "TUnit.Assertions": {
         "type": "Direct",
-        "requested": "[1.90.0, )",
-        "resolved": "1.90.0",
-        "contentHash": "iQCc/86103Ny5WmWjNPlDgmm/3eZ9j4+xHtEEKtI5ZWOzneoDX7RV+XHB5RjZiRBfVTDmxJESdK5J4arSjoybg=="
+        "requested": "[1.90.6, )",
+        "resolved": "1.90.6",
+        "contentHash": "el5I5ZZocgb0COes8lXI5d6sbTOupqX9FP3qTVIMvX007igABRpSxmusetoDXjI/dP825fUa/qWwplR+9BcqeQ=="
       },
       "TUnit.Core": {
         "type": "Direct",
-        "requested": "[1.90.0, )",
-        "resolved": "1.90.0",
-        "contentHash": "JjR4AqyA5NvXdG+qS6KF1nYcWpg/34emzvdKp+raZhH4zDhvOdrQphv8u1lej45ZiSGKdfJncb3IeePPWtcObA=="
+        "requested": "[1.90.6, )",
+        "resolved": "1.90.6",
+        "contentHash": "lnixF890JXRW2GGyeK9aHq3tqgoLkHDH6f4n7q0+njzdfv2ka1FXVOeU3zaqBvwZiOhZf+BtxtXhw4kZFyFVgw=="
       },
       "Verify.TUnit": {
         "type": "Direct",
-        "requested": "[33.8.0, )",
-        "resolved": "33.8.0",
-        "contentHash": "hB/JtlTqsZKMx4WVPVEJuZtS+xRSlfxw5TFlVKz/noZ8g8yKewagX+EHBm6kMa3AXp8kLg4epMyNwrK53vbsrw==",
+        "requested": "[33.9.0, )",
+        "resolved": "33.9.0",
+        "contentHash": "TbUNBaxGI2gTtfZ4JryDd6QIG9vJXblwe75i1GOqRvdZ3KknziQYZZ15O4AaYaPUN0ugofX05zRHpIP+xA1i+A==",
         "dependencies": {
           "Argon": "0.38.2",
-          "DiffEngine": "21.2.1",
+          "DiffEngine": "21.2.2",
           "SimpleInfoName": "3.2.1",
-          "TUnit.Core": "1.88.0",
-          "Verify": "33.8.0"
+          "TUnit.Core": "1.90.6",
+          "Verify": "33.9.0"
         }
       },
       "Argon": {
@@ -90,8 +90,8 @@
       },
       "DiffEngine": {
         "type": "Transitive",
-        "resolved": "21.2.1",
-        "contentHash": "R8sDj+9AravZDOQA3CDxnSYcjT6622a66xnH+jdiu8XR96mDBHVRMGuN15EPffqmoekWFxU6VlJ76D8NxYv+vA==",
+        "resolved": "21.2.2",
+        "contentHash": "+CDFdqMQ1bSowQ7d8Voi0aOvA6+9R1EIFSqrfzUvMvG/DXijFZW1mtFXnnrShEJ8Q29ER5jyG+j7S/WBaj3e2Q==",
         "dependencies": {
           "EmptyFiles": "8.20.1"
         }
@@ -196,22 +196,22 @@
       },
       "TUnit.Engine": {
         "type": "Transitive",
-        "resolved": "1.90.0",
-        "contentHash": "YbkGniMlEvZeJB90FOUgu5O39q7nibnzvOd5GSgP6dpslqwNdDG6GPLRMmo+DJmW4pk/QZMCzrTaRr8rOZ2CDg==",
+        "resolved": "1.90.6",
+        "contentHash": "7kQWSCpKOWjDcYcysZ/WL7gTUHY4JZWrAkKVCdrVBlKBQBxfC+30ioJnpezgnkxFY7Okwjnu7ClLYELF5zJggA==",
         "dependencies": {
           "Microsoft.Testing.Extensions.TrxReport.Abstractions": "2.5.3",
           "Microsoft.Testing.Platform": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3",
-          "TUnit.Core": "1.90.0"
+          "TUnit.Core": "1.90.6"
         }
       },
       "Verify": {
         "type": "Transitive",
-        "resolved": "33.8.0",
-        "contentHash": "Ag7EWiK4q6+9UORzIebG2UVZbdd3dogv8CLSJZ4h2uEE8GJVwAo550R9+hdp24sdK/zim+934rc+ubvnHEQB5w==",
+        "resolved": "33.9.0",
+        "contentHash": "na7ddFBmDy0mJPSXoqjRmfIRg7JbyqUcWN3QtmS3mXSFt/ROKan/eEeSjUkcGr3dt83U0FS/+W7gSkUXhyXd3g==",
         "dependencies": {
           "Argon": "0.38.2",
-          "DiffEngine": "21.2.1",
+          "DiffEngine": "21.2.2",
           "SimpleInfoName": "3.2.1"
         }
       },

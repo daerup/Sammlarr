@@ -28,9 +28,9 @@
       },
       "TUnit.Assertions": {
         "type": "Direct",
-        "requested": "[1.90.0, )",
-        "resolved": "1.90.0",
-        "contentHash": "iQCc/86103Ny5WmWjNPlDgmm/3eZ9j4+xHtEEKtI5ZWOzneoDX7RV+XHB5RjZiRBfVTDmxJESdK5J4arSjoybg=="
+        "requested": "[1.90.6, )",
+        "resolved": "1.90.6",
+        "contentHash": "el5I5ZZocgb0COes8lXI5d6sbTOupqX9FP3qTVIMvX007igABRpSxmusetoDXjI/dP825fUa/qWwplR+9BcqeQ=="
       },
       "Microsoft.Extensions.Configuration": {
         "type": "Transitive",
