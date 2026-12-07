@@ -3,18 +3,18 @@
 
 |||
 |:---|:---|
-| Generated on: | 12/07/2026 - 02:07:57 |
+| Generated on: | 12/07/2026 - 06:45:42 |
 | Parser: | MultiReport (9x Cobertura) |
 | Assemblies: | 11 |
 | Classes: | 1600 |
 | Files: | 1129 |
-| **Line coverage:** | 88.3% (44266 of 50111) |
-| Covered lines: | 44266 |
-| Uncovered lines: | 5845 |
+| **Line coverage:** | 88.3% (44265 of 50111) |
+| Covered lines: | 44265 |
+| Uncovered lines: | 5846 |
 | Coverable lines: | 50111 |
 | Total lines: | 73947 |
-| **Branch coverage:** | 80.8% (16781 of 20749) |
-| Covered branches: | 16781 |
+| **Branch coverage:** | 80.8% (16782 of 20749) |
+| Covered branches: | 16782 |
 | Total branches: | 20749 |
 | **Method coverage:** | [Feature is only available for sponsors](https://reportgenerator.io/pro) |
 
@@ -433,7 +433,7 @@
 |Core.Datasets.DatasetRequest|100%||
 |Core.Datasets.DatasetSchedule|80%|83.3%|
 |Core.Datasets.DatasetsModule|100%||
-|Core.Datasets.DatasetTicker|90.9%|100%|
+|Core.Datasets.DatasetTicker|81.8%|100%|
 |Core.DI.DiModule|100%||
 |Core.DI.KeyedServiceIndex<TKey, TService>|100%||
 |Core.DI.KeyedServiceSet<TKey, TService>|100%||
@@ -544,8 +544,8 @@
 |Core.Processing.QueryProcessor.RuleChecks<T>|100%|100%|
 |Core.Processing.QueryProcessor.SlotLine<T>|100%||
 |Core.Processing.QueryProcessor.SlotLine<T>|100%|100%|
-|Core.Processing.QueryProcessor<T>|100%|92.3%|
 |Core.Processing.QueryProcessor<T>|100%|96.8%|
+|Core.Processing.QueryProcessor<T>|100%|92.3%|
 |Core.Processing.ShuffleRank|100%||
 |Core.Providers.ProviderRateLimitReporter|100%|100%|
 |Core.Providers.ProvidersModule|100%||
@@ -734,11 +734,11 @@
 |System.Text.RegularExpressions.Generated.RunnerFactory.Runner|||
 
 </details>
-<details><summary>Domain - 97.7%</summary>
+<details><summary>Domain - 97.6%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**Domain**|**97.7%**|**89.3%**|
+|**Domain**|**97.6%**|**89.3%**|
 |Domain.Auth.SecretRejectedException|100%||
 |Domain.Blocklist.BlocklistChangedEvent|100%||
 |Domain.Blocklist.BlocklistedMedia|0%||
@@ -905,7 +905,7 @@
 |Domain.Wantlist.Arr.ArrSearchTerm|100%||
 |Domain.Wantlist.Arr.ArrSinkConfig|100%|85.7%|
 |Domain.Wantlist.Arr.ArrTagFeed|100%||
-|Domain.Wantlist.Arr.ArrTagScheme|100%|88.8%|
+|Domain.Wantlist.Arr.ArrTagScheme|97.8%|88.8%|
 |Domain.Wantlist.Arr.ArrTagSlug|100%|100%|
 |Domain.Wantlist.Arr.ArrTagUser|100%||
 |Domain.Wantlist.Outbox.OutboxSnapshot|100%|100%|
@@ -958,11 +958,11 @@
 |Messaging.WolverineMessagePublisher<TMessage>|100%||
 
 </details>
-<details><summary>Observability - 80.9%</summary>
+<details><summary>Observability - 81.1%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**Observability**|**80.9%**|**74%**|
+|**Observability**|**81.1%**|**74.3%**|
 |Observability.Diagnostics.DiagnosticsLogEntry|100%||
 |Observability.Diagnostics.DiagnosticsModule|0%||
 |Observability.Diagnostics.DiagnosticsSpanEntry|100%||
@@ -993,7 +993,7 @@
 |Observability.Tracing.TracingProxy<T, TItem>|79.5%|100%|
 |Observability.Tracing.TracingProxy<T, TResult>|79.5%|100%|
 |Observability.Tracing.TracingProxy<T>|79.5%|100%|
-|Observability.Tracing.TracingProxy<T>|83.7%|85.7%|
+|Observability.Tracing.TracingProxy<T>|88.3%|92.8%|
 |Observability.Tracing.TracingRegistration|100%|100%|
 |Observability.Tracing.TracingRegistration<TInterface, TImplementation>|100%|100%|
 |Observability.Tracing.TracingRegistration<TInterface>|100%|100%|
