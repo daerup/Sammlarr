@@ -6,45 +6,45 @@
 		<PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.1" />
 		<PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
 		<PackageVersion Include="Aspire.Hosting.Testing" Version="17.0.1" />
-		<PackageVersion Include="BlazorBlueprint.Components" Version="4.2.0" />
+		<PackageVersion Include="BlazorBlueprint.Components" Version="4.3.0" />
 		<PackageVersion Include="BlazorBlueprint.Icons.Lucide" Version="2.0.2" />
-		<PackageVersion Include="BlazorBlueprint.Primitives" Version="4.2.0" />
-		<PackageVersion Include="CronExpressionDescriptor" Version="3.5.0" />
+		<PackageVersion Include="BlazorBlueprint.Primitives" Version="4.3.0" />
+		<PackageVersion Include="CronExpressionDescriptor" Version="3.19.0" />
 		<PackageVersion Include="Cronos" Version="0.13.0" />
 		<PackageVersion Include="Dapper" Version="2.1.100" />
-		<PackageVersion Include="Fluid.Core" Version="3.0.0" />
+		<PackageVersion Include="Fluid.Core" Version="3.0.1" />
 		<PackageVersion Include="Humanizer.Core" Version="3.0.10" />
-		<PackageVersion Include="Microsoft.AspNetCore.Components.Authorization" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.AspNetCore.DataProtection" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="11.0.0" />
+		<PackageVersion Include="Microsoft.AspNetCore.Components.Authorization" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.AspNetCore.DataProtection" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="11.0.1" />
 		<PackageVersion Include="Microsoft.CodeAnalysis.Common" Version="5.12.0" />
 		<PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
-		<PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="11.1.0" />
 		<PackageVersion Include="Microsoft.Extensions.Diagnostics.Testing" Version="11.0.1" />
 		<PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
-		<PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
-		<PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.0" />
+		<PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.1" />
 		<PackageVersion Include="MinVer" Version="8.0.0" />
 		<PackageVersion Include="NetArchTest.eNhancedEdition" Version="1.4.5" />
-		<PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
-		<PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
-		<PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
+		<PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
+		<PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
+		<PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.22.0" />
 		<PackageVersion Include="OpenTelemetry.Instrumentation.EntityFrameworkCore" Version="1.21.0-beta.2" />
-		<PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.0" />
+		<PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.22.0" />
 		<PackageVersion Include="Semver" Version="3.0.0" />
-		<PackageVersion Include="Serilog" Version="4.4.1" />
-		<PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.0" />
-		<PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
-		<PackageVersion Include="Serilog.Sinks.OpenTelemetry" Version="4.3.0" />
-		<PackageVersion Include="SkiaSharp" Version="4.158.0" />
-		<PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.158.0" />
-		<PackageVersion Include="System.Linq.Dynamic.Core" Version="1.8.0" />
+		<PackageVersion Include="Serilog" Version="4.4.2" />
+		<PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.1" />
+		<PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
+		<PackageVersion Include="Serilog.Sinks.OpenTelemetry" Version="4.3.1" />
+		<PackageVersion Include="SkiaSharp" Version="4.159.0" />
+		<PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.159.0" />
+		<PackageVersion Include="System.Linq.Dynamic.Core" Version="1.8.2" />
 		<PackageVersion Include="TickerQ" Version="10.4.0" />
 		<PackageVersion Include="TickerQ.EntityFrameworkCore" Version="10.4.0" />
 		<PackageVersion Include="TUnit.Core" Version="1.90.6" />
@@ -58,12 +58,12 @@
 		<PackageVersion Include="CsCheck" Version="5.0.2" />
 		<PackageVersion Include="Verify.TUnit" Version="33.9.0" />
 		<PackageVersion Include="Vogen" Version="8.0.7" />
-		<PackageVersion Include="WolverineFx" Version="6.66.1" />
-		<PackageVersion Include="WolverineFx.Sqlite" Version="6.66.1" />
+		<PackageVersion Include="WolverineFx" Version="6.68.4" />
+		<PackageVersion Include="WolverineFx.Sqlite" Version="6.68.4" />
 	</ItemGroup>
 	<ItemGroup>
 		<GlobalPackageReference Include="DotNet.ReproducibleBuilds" Version="2.0.5" />
-		<GlobalPackageReference Include="Meziantou.Analyzer" Version="3.0.343" />
+		<GlobalPackageReference Include="Meziantou.Analyzer" Version="3.0.362" />
 		<GlobalPackageReference Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" Version="5.6.0" />
 	</ItemGroup>
 </Project>
