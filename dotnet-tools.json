@@ -3,35 +3,35 @@
   "isRoot": true,
   "tools": {
     "csharpier": {
-      "version": "1.4.2",
+      "version": "1.4.3",
       "commands": [
         "csharpier"
       ],
       "rollForward": false
     },
     "husky": {
-      "version": "0.9.1",
+      "version": "0.9.2",
       "commands": [
         "husky"
       ],
       "rollForward": true
     },
     "dotnet-reportgenerator-globaltool": {
-      "version": "5.6.1",
+      "version": "5.6.4",
       "commands": [
         "reportgenerator"
       ],
       "rollForward": false
     },
     "jetbrains.resharper.globaltools": {
-      "version": "2026.3.0.2",
+      "version": "2026.3.2",
       "commands": [
         "jb"
       ],
       "rollForward": false
     },
     "nuget-license": {
-      "version": "4.0.19",
+      "version": "4.0.21",
       "commands": [
         "nuget-license"
       ],

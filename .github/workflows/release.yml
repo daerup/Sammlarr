@@ -89,7 +89,7 @@ jobs:
         env:
           TRIVY_PLATFORM: linux/amd64
         with:
-          version: v0.76.2
+          version: v0.77.0
           image-ref: ghcr.io/daerup/sammlarr@${{ steps.build.outputs.digest }}
           format: cyclonedx
           output: sbom/sammlarr-image.cdx.json
